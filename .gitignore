@@ -1,0 +1,17 @@
+# Trained models - NEVER commit these
+*.keras
+*.h5
+*.pth
+*.pt
+*.pkl
+*.pickle
+*.joblib
+
+# Model folders
+models/
+saved_models/
+checkpoints/
+weights/
+__pycache__/
+*.pyc
+.DS_Store
